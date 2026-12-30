@@ -1,0 +1,11 @@
+judul,tanggal,sentimen,panjang_teks,teks_bersih,split,y_true,y_pred,dugaan_penyebab
+"Direktur Garuda Salman El Farisiy Meninggal, Ini Sosoknya!",2024/01/01,negatif,8,direktur garuda salman el farisiy meninggal ini sosoknya,test,negatif,netral,
+"Kilau Emas Dunia Meredup, Berapa Harganya Sekarang?",2024/01/27,negatif,7,kilau emas dunia meredup berapa harganya sekarang,test,negatif,netral,
+"ADB Beri Utang Rp6,6 T ke RI, Bangun Sanitasi",2024/02/01,netral,9,"adb beri utang rp6,6 t ke ri bangun sanitasi",test,netral,positif,
+"Gurita Bisnis Raffi Ahmad, RANS Punya Valuasi Rp 3 T & Berencana IPO",2024/02/02,positif,13,gurita bisnis raffi ahmad rans punya valuasi rp 3 t berencana ipo,test,positif,netral,
+Ini Alasan Investor Asing Kepincut Investasi di Pasar Modal RI,2024/02/15,netral,10,ini alasan investor asing kepincut investasi di pasar modal ri,test,netral,positif,
+Pelunasan Pokok Surat Utang WIKA Diperpanjang,2024/02/16,netral,6,pelunasan pokok surat utang wika diperpanjang,test,netral,positif,
+"IHSG Cuma Ngegas 2 Hari Pasca Pemilu, BEI Ungkap Alasannya",2024/02/20,netral,10,ihsg cuma ngegas 2 hari pasca pemilu bei ungkap alasannya,test,netral,negatif,
+"Raksasa Makanan Sehat Singapura Masuk Pasar RI, Ini Targetnya",2024/02/20,positif,9,raksasa makanan sehat singapura masuk pasar ri ini targetnya,test,positif,netral,
+BI Siap Sinergi dengan Presiden Terpilih 2024,2024/02/21,netral,7,bi siap sinergi dengan presiden terpilih 2024,test,netral,positif,
+"Bank RI Laris Manis! Investor Korea dan Jepang Antri, Ini Kata Bos OJK",2024/02/22,positif,13,bank ri laris manis investor korea dan jepang antri ini kata bos ojk,test,positif,netral,

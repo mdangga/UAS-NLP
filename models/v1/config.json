@@ -1,0 +1,34 @@
+{
+  "version": "v1",
+  "seed": 42,
+  "model_name": "linearsvc_pembanding",
+  "model": {
+    "model": "linearsvc_pembanding",
+    "ngram_max": 2,
+    "C": 1.0,
+    "class_weight": "balanced",
+    "train_sec": 0.164,
+    "val_macro_f1": 0.8165808844005175
+  },
+  "max_features": 5000,
+  "val_macro_f1": 0.8165808844005175,
+  "tfidf": {
+    "max_features": 5000,
+    "ngram_max": 2,
+    "token_pattern": "(?u)\\d+(?:[.,]\\d+)*%?|\\w+"
+  },
+  "preprocessing": "preprocessing.bersihkan_teks",
+  "preprocessing_script": "Preprocessing.py",
+  "near_dup_threshold": 0.9,
+  "test_macro_f1": 0.8081011904934347,
+  "n_train": 6754,
+  "n_val": 1461,
+  "n_test": 1463,
+  "library": {
+    "python": "3.13.0",
+    "scikit-learn": "1.7.2",
+    "numpy": "2.2.5",
+    "pandas": "2.2.3",
+    "joblib": "1.5.2"
+  }
+}

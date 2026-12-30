@@ -1,0 +1,2 @@
+timestamp,model_version,text_hash,teks_bersih,pred_label,latency_ms,koreksi_label,catatan,status_perbaikan
+2026-12-27 14:46:11,v1,c75a491ec228,cuan rp 27 miliar tragis masuk penjara,netral,2.74,negatif,,applied_v2
